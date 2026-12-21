@@ -1,22 +1,9 @@
 import type { Metadata } from "next"
-import { Caveat, Outfit } from "next/font/google"
 import "./globals.css"
 import Navigation from "@/components/Navigation"
 import ScrollProgress from "@/components/ScrollProgress"
 import BackToTop from "@/components/BackToTop"
 import { profile } from "@/content/profile"
-
-const outfit = Outfit({
-  variable: "--font-outfit",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-})
-
-const caveat = Caveat({
-  variable: "--font-caveat",
-  subsets: ["latin"],
-  weight: ["400", "600"],
-})
 
 export const metadata: Metadata = {
   title: `${profile.name} — ${profile.title}`,
@@ -30,7 +17,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${outfit.variable} ${caveat.variable}`}>
+    <html lang="en">
       <body suppressHydrationWarning>
         <ScrollProgress />
         <Navigation />
