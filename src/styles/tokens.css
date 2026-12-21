@@ -1,0 +1,71 @@
+:root {
+  /* Sketchbook palette — warm paper, graphite, restrained accents */
+  --ql-canvas: #f7f3ea; /* warm ivory paper */
+  --ql-paper: #f7f3ea;
+  --ql-surface: #efe9dc; /* paper shadow panel */
+  --ql-surface-raised: #fffdf8; /* slightly brighter paper */
+  --ql-surface-tinted: #ece4d2;
+  --ql-lavender: #e3dff3; /* soft lavender panel */
+  --ql-purple-soft: #e8e2f4;
+  --ql-mauve-soft: #f0e4ea;
+
+  --ql-accent: #7b6ba8; /* muted purple */
+  --ql-accent-strong: #5a4e80; /* readable purple */
+  --ql-purple: #7b6ba8;
+  --ql-purple-strong: #5a4e80;
+  --ql-primary: #4a6b52; /* readable olive-green emphasis */
+  --ql-primary-strong: #3a5540;
+  --ql-olive: #6f7b4f; /* olive green */
+  --ql-olive-strong: #4a6b52;
+  --ql-olive-soft: #dde3c8;
+  --ql-mauve: #b08a9e; /* muted mauve */
+  --ql-mauve-strong: #7a5c6f;
+
+  --ql-ink: #26231f; /* deep charcoal */
+  --ql-ink-muted: #5c554c; /* natural graphite */
+  --ql-ink-subtle: #6e665c;
+  --ql-graphite: #3f3a34;
+  --ql-pencil: rgba(38, 35, 31, 0.55); /* pencil stroke */
+  --ql-pencil-soft: rgba(38, 35, 31, 0.28);
+
+  --ql-mint: #bfe3d0; /* fresh mint */
+  --ql-mint-strong: #8cc4a8;
+  --ql-highlight: #e3dff3; /* soft luminous accent */
+
+  --ql-border: rgba(38, 35, 31, 0.14);
+  --ql-border-strong: rgba(38, 35, 31, 0.3);
+  --ql-focus-ring: #4a6b52;
+  --ql-overlay: rgba(38, 35, 31, 0.45);
+
+  /* Kept for backwards compatibility; no gradient is applied */
+  --ql-satin: #fffdf8;
+
+  --ql-font-display: var(--font-outfit), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, sans-serif;
+  --ql-font-body: var(--font-outfit), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, sans-serif;
+  --ql-font-annotation: var(--font-caveat), "Segoe Script", cursive;
+  --ql-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --ql-tracking-display: -0.01em;
+  --ql-tracking-label: 0.06em;
+
+  --ql-radius-sm: 0.4rem;
+  --ql-radius-md: 0.65rem;
+  --ql-radius-lg: 0.9rem;
+  --ql-radius-xl: 1.25rem;
+  --ql-radius-pill: 9999px;
+
+  --ql-ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --ql-ease-gentle: cubic-bezier(0.4, 0, 0.2, 1);
+  --ql-duration-fast: 180ms;
+  --ql-duration-base: 280ms;
+  --ql-duration-slow: 350ms;
+
+  /* Soft neo-brutalism: subtle offset shadows */
+  --ql-shadow-offset: 3px 3px 0 rgba(38, 35, 31, 0.14);
+  --ql-shadow-offset-strong: 4px 4px 0 rgba(38, 35, 31, 0.22);
+  --ql-shadow-soft: 0 1px 2px rgba(38, 35, 31, 0.04),
+    0 6px 18px rgba(38, 35, 31, 0.06);
+  --ql-shadow-lift: 0 10px 30px rgba(38, 35, 31, 0.1);
+}
